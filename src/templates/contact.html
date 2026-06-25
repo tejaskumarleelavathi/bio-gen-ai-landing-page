@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages.contact.title }}{% endblock %}
+{% block description %}{{ content.meta.pages.contact.description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages.contact.title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages.contact.description }}{% endblock %}
+
+{% block head_extra %}
+<!-- reCAPTCHA v2 — replace YOUR_SITE_KEY with your actual Google reCAPTCHA site key -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="contact-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">CON·TACT·001</span>
+    <h1 id="contact-heading">{{ content.contact.heading }}</h1>
+    <p class="page-hero-sub">{{ content.contact.subtext }}</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Contact form">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Info + privacy notice -->
+      <div class="contact-info">
+        <span class="section-eyebrow">CONF·PRIV·002</span>
+        <h2>Your privacy matters.</h2>
+        <p>We treat every inquiry with discretion and respond within one business day.</p>
+        <div class="contact-privacy">
+          <p>{{ content.contact.privacy_text }}</p>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="form-card">
+        <form id="contact-form"
+              action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+              method="POST"
+              novalidate
+              aria-label="Contact form">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="first_name">First Name <span class="required" aria-hidden="true">*</span></label>
+              <input class="form-control" type="text" id="first_name" name="first_name"
+                     autocomplete="given-name" required data-required aria-required="true">
+              <span class="form-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="last_name">Last Name <span class="required" aria-hidden="true">*</span></label>
+              <input class="form-control" type="text" id="last_name" name="last_name"
+                     autocomplete="family-name" required data-required aria-required="true">
+              <span class="form-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="email">Email <span class="required" aria-hidden="true">*</span></label>
+            <input class="form-control" type="email" id="email" name="email"
+                   autocomplete="email" required data-required aria-required="true">
+            <span class="form-error" role="alert"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="job_title">Job Title <span class="required" aria-hidden="true">*</span></label>
+              <input class="form-control" type="text" id="job_title" name="job_title"
+                     autocomplete="organization-title" required data-required aria-required="true">
+              <span class="form-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="company">Company <span class="required" aria-hidden="true">*</span></label>
+              <input class="form-control" type="text" id="company" name="company"
+                     autocomplete="organization" required data-required aria-required="true">
+              <span class="form-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="interested_in">Interested In <span class="required" aria-hidden="true">*</span></label>
+            <select class="form-control" id="interested_in" name="interested_in"
+                    required data-required aria-required="true">
+              <option value="" disabled selected>Select an area of interest</option>
+              {% for opt in content.contact.interested_in_options %}
+              <option value="{{ opt }}">{{ opt }}</option>
+              {% endfor %}
+            </select>
+            <span class="form-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="comments">Comments <span class="required" aria-hidden="true">*</span></label>
+            <textarea class="form-control" id="comments" name="comments"
+                      rows="4" required data-required aria-required="true"
+                      placeholder="Tell us about your project or question…"></textarea>
+            <span class="form-error" role="alert"></span>
+          </div>
+
+          <!-- reCAPTCHA v2 — replace YOUR_SITE_KEY with your Google reCAPTCHA site key -->
+          <div class="recaptcha-row">
+            <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
+          </div>
+          <p class="recaptcha-badge" style="margin-top:.5rem">Protected by reCAPTCHA &mdash; Google <a href="https://policies.google.com/privacy" style="color:inherit" target="_blank" rel="noopener">Privacy</a> &amp; <a href="https://policies.google.com/terms" style="color:inherit" target="_blank" rel="noopener">Terms</a></p>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-navy" style="align-self:flex-start;padding:.875rem 2rem">
+              Send Message
+            </button>
+            <p class="form-success" role="status" aria-live="polite">
+              Thank you — your message has been received. We'll be in touch within 24 hours.
+            </p>
+            <p class="form-failure" role="alert" aria-live="assertive">
+              Something went wrong. Please try again or email us directly at <a href="mailto:{{ content.contact.delivery_email }}" style="color:inherit">{{ content.contact.delivery_email }}</a>.
+            </p>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

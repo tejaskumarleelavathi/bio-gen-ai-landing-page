@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}{{ content.meta.site_name }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{% endblock %}">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type"        content="website">
+  <meta property="og:site_name"   content="{{ content.meta.site_name }}">
+  <meta property="og:title"       content="{% block og_title %}{{ content.meta.site_name }}{% endblock %}">
+  <meta property="og:description" content="{% block og_desc %}{% endblock %}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ css_path }}styles.css">
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+
+<!-- ════ NAVIGATION ════ -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="{{ content.meta.site_name }} home">
+      <img src="{{ assets_path }}logo.png" alt="BioGenAI Solutions" class="nav-logo-img">
+    </a>
+
+    <button class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-items"
+            aria-label="Toggle navigation">
+      <span class="nav-toggle-icon"></span>
+    </button>
+
+    <ul class="nav-items" id="nav-items" role="list">
+
+      <!-- Home (no mega) -->
+      <li class="nav-item">
+        <a href="/" class="nav-link{% if current_page == '/' %} nav-link--active{% endif %}">Home</a>
+      </li>
+
+      <!-- Solutions (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="solutions">
+        <a href="/solutions" class="nav-link{% if current_page == '/solutions' %} nav-link--active{% endif %}">Solutions</a>
+      </li>
+
+      <!-- Services (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="services">
+        <a href="/services" class="nav-link{% if current_page == '/services' %} nav-link--active{% endif %}">Services</a>
+      </li>
+
+      <!-- Research (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="research">
+        <a href="/research" class="nav-link{% if current_page == '/research' %} nav-link--active{% endif %}">Research</a>
+      </li>
+
+      <!-- News (no mega) -->
+      <li class="nav-item">
+        <a href="/news" class="nav-link{% if current_page == '/news' %} nav-link--active{% endif %}">News</a>
+      </li>
+
+      <!-- Contact (no mega) -->
+      <li class="nav-item">
+        <a href="/contact" class="nav-link{% if current_page == '/contact' %} nav-link--active{% endif %}">Contact</a>
+      </li>
+
+      <!-- About (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="about">
+        <a href="/about" class="nav-link{% if current_page == '/about' %} nav-link--active{% endif %}">About</a>
+      </li>
+
+    </ul>
+
+    <div class="nav-lang">
+      <button class="lang-btn" aria-expanded="false" aria-haspopup="listbox" aria-label="Select language">
+        <svg class="lang-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        EN
+      </button>
+      <ul class="lang-dropdown" role="listbox" aria-label="Language options">
+        <li role="option" aria-selected="true"  data-lang="en" class="lang-option lang-option--active">English</li>
+        <li role="option" aria-selected="false" data-lang="es" class="lang-option lang-option--soon">Español <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="ar" class="lang-option lang-option--soon">العربية <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="fr" class="lang-option lang-option--soon">Français <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="de" class="lang-option lang-option--soon">Deutsch <span class="lang-soon">Soon</span></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ════ MEGA MENU PANELS (fixed below nav) ════ -->
+
+<!-- Solutions panel -->
+<div class="mega-panel" id="mega-solutions" role="region" aria-label="Solutions menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Explore Solutions</span>
+        <a href="/solutions" class="mega-link-lg">Generative AI Solutions</a>
+        <a href="/solutions" class="mega-link-lg">Agentic AI Systems</a>
+        <a href="/solutions" class="mega-link-lg">RAG Knowledge Systems</a>
+        <hr class="mega-divider">
+        <a href="/solutions" class="mega-link-sm">View all solutions →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Capabilities</span>
+        <a href="/solutions" class="mega-link">LLM Development</a>
+        <a href="/solutions" class="mega-link">Clinical Decision Support</a>
+        <a href="/solutions" class="mega-link">Scientific Literature Mining</a>
+        <a href="/solutions" class="mega-link">Precision Medicine AI</a>
+        <a href="/solutions" class="mega-link">Multi-Agent Pipelines</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Get Started</span>
+        <a href="/contact" class="mega-link">Request a Consultation</a>
+        <a href="/research" class="mega-link">Related Research</a>
+        <a href="/about"   class="mega-link">Our Approach</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Services panel -->
+<div class="mega-panel" id="mega-services" role="region" aria-label="Services menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Our Services</span>
+        <a href="/services" class="mega-link-lg">AI/ML Consulting</a>
+        <a href="/services" class="mega-link-lg">Bioinformatics &amp; Genomics</a>
+        <a href="/services" class="mega-link-lg">Healthcare Interoperability</a>
+        <a href="/services" class="mega-link-lg">Precision Medicine</a>
+        <hr class="mega-divider">
+        <a href="/services" class="mega-link-sm">View all services →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Specializations</span>
+        <a href="/services" class="mega-link">HL7 FHIR Integration</a>
+        <a href="/services" class="mega-link">EHR Connectivity</a>
+        <a href="/services" class="mega-link">Genomic Data Analysis</a>
+        <a href="/services" class="mega-link">Deep Learning Models</a>
+        <a href="/services" class="mega-link">Biostatistics</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Work with Us</span>
+        <a href="/contact" class="mega-link">Start a Project</a>
+        <a href="/about"   class="mega-link">About BioGenAI</a>
+        <a href="/research" class="mega-link">Published Research</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Research panel -->
+<div class="mega-panel" id="mega-research" role="region" aria-label="Research menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Research</span>
+        <a href="/research" class="mega-link-lg">Published Papers</a>
+        <a href="/research" class="mega-link-lg">AI in Biostatistics</a>
+        <a href="/research" class="mega-link-lg">Bioinformatics Work</a>
+        <hr class="mega-divider">
+        <a href="/research" class="mega-link-sm">View all research →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Topics</span>
+        <a href="/research" class="mega-link">Machine Learning</a>
+        <a href="/research" class="mega-link">Genomics &amp; Sequencing</a>
+        <a href="/research" class="mega-link">Computational Biology</a>
+        <a href="/research" class="mega-link">Healthcare AI</a>
+        <a href="/research" class="mega-link">Agentic Systems</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Collaborate</span>
+        <a href="/contact" class="mega-link">Research Inquiries</a>
+        <a href="/about"   class="mega-link">About the Team</a>
+        <a href="/contact" class="mega-link">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About panel -->
+<div class="mega-panel" id="mega-about" role="region" aria-label="About menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Company</span>
+        <a href="/about" class="mega-link-lg">About BioGenAI</a>
+        <a href="/about" class="mega-link-lg">Vision &amp; Mission</a>
+        <a href="/about" class="mega-link-lg">Our Philosophy</a>
+        <hr class="mega-divider">
+        <a href="/about" class="mega-link-sm">Full company profile →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Navigate</span>
+        <a href="/solutions" class="mega-link">Solutions</a>
+        <a href="/services"  class="mega-link">Services</a>
+        <a href="/research"  class="mega-link">Research</a>
+        <a href="/news"      class="mega-link">News</a>
+        <a href="/contact"   class="mega-link">Contact</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Legal</span>
+        <a href="/privacy-policy"   class="mega-link">Privacy Policy</a>
+        <a href="/terms-of-service" class="mega-link">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ MAIN CONTENT ════ -->
+<main id="main-content">
+  {% block content %}{% endblock %}
+</main>
+
+<!-- ════ FOOTER ════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="{{ assets_path }}logo.png" alt="BioGenAI Solutions" class="footer-logo-img">
+        <p class="footer-tagline">Precision AI for Healthcare &amp; Life Sciences</p>
+      </div>
+      <div>
+        <p class="footer-col-label">Legal</p>
+        <ul class="footer-links">
+          {% for link in content.footer.legal_links %}
+          <li><a href="{{ link.url }}" class="footer-link">{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-label">Company</p>
+        <ul class="footer-links">
+          {% for link in content.footer.company_links %}
+          <li><a href="{{ link.url }}" class="footer-link">{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; {{ year }} BioGenAI Solutions. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="{{ js_path }}main.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

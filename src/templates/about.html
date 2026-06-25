@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages.about.title }}{% endblock %}
+{% block description %}{{ content.meta.pages.about.description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages.about.title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages.about.description }}{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="about-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">ORG·ABOUT·001</span>
+    <h1 id="about-heading">About</h1>
+    <p class="page-hero-sub">Dedicated to transforming healthcare and life sciences through responsible, human-centered AI innovation.</p>
+  </div>
+</section>
+
+<!-- Vision / Mission / Philosophy -->
+<section class="section" aria-labelledby="vmp-heading">
+  <div class="container">
+    <span class="section-eyebrow">FOUND·VMP·002</span>
+    <h2 id="vmp-heading" style="margin-bottom:2rem">Our Foundation</h2>
+
+    <div class="vmpc-grid">
+      <div class="vmpc-card">
+        <span class="vmpc-tag">Vision</span>
+        <p>{{ content.about.vision }}</p>
+      </div>
+      <div class="vmpc-card">
+        <span class="vmpc-tag">Mission</span>
+        <p>{{ content.about.mission }}</p>
+      </div>
+      <div class="vmpc-card">
+        <span class="vmpc-tag">Philosophy</span>
+        <p>{{ content.about.philosophy }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Company description -->
+<section class="section section--gray" aria-labelledby="company-desc-heading">
+  <div class="container">
+    <span class="section-eyebrow">ORG·DESC·003</span>
+    <h2 id="company-desc-heading" style="margin-bottom:2rem">About BioGenAI Solutions</h2>
+    <div class="about-desc">
+      {% for para in content.about.company_description.split('\n\n') %}
+      <p>{{ para }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner" aria-labelledby="about-cta-heading">
+  <div class="container cta-banner-inner">
+    <h2 id="about-cta-heading">Partner With Us</h2>
+    <p>Let's discuss how BioGenAI Solutions can help advance your healthcare or life science initiative.</p>
+    <div class="cta-banner-actions">
+      <a href="/contact" class="btn btn-white">Get in Touch</a>
+      <a href="/research" class="btn btn-outline-white">View Research</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

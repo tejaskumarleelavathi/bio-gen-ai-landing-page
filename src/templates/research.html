@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages.research.title }}{% endblock %}
+{% block description %}{{ content.meta.pages.research.description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages.research.title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages.research.description }}{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="research-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">PUB·RES·001</span>
+    <h1 id="research-heading">Research</h1>
+    <p class="page-hero-sub">Published work advancing artificial intelligence applications in biostatistics, bioinformatics, and computational biology.</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Research papers">
+  <div class="container">
+    {% if content.research_papers %}
+    <div class="research-list">
+      {% for paper in content.research_papers %}
+      <div class="research-item">
+        <span class="research-index">RES·{{ '%02d'|format(loop.index) }}</span>
+        <div class="research-content">
+          <p class="research-title">{{ paper.title }}</p>
+          <p class="research-author">{{ paper.author }}</p>
+          <a href="{{ paper.url }}"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="research-link">
+            Read Paper
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <p>Research papers will appear here as they are published.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% endblock %}

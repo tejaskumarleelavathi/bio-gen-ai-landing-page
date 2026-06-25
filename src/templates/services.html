@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages.services.title }}{% endblock %}
+{% block description %}{{ content.meta.pages.services.description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages.services.title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages.services.description }}{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="services-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">BIO·SVC·001</span>
+    <h1 id="services-heading">Services</h1>
+    <p class="page-hero-sub">Professional AI consulting, bioinformatics analysis, and healthcare technology services delivered with scientific rigor.</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Services list">
+  <div class="container">
+    {% if content.services %}
+    <div class="cards-grid">
+      {% for svc in content.services %}
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M4.93 4.93l1.41 1.41M19.07 19.07l-1.41-1.41M4.93 19.07l1.41-1.41M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+        </div>
+        <h3>{{ svc.title }}</h3>
+        <p>{{ svc.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <p>Services content is coming soon.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="cta-banner" aria-labelledby="svc-cta-heading">
+  <div class="container cta-banner-inner">
+    <h2 id="svc-cta-heading">Ready to Get Started?</h2>
+    <p>Discuss your project requirements with our team and discover how we can help accelerate your work.</p>
+    <div class="cta-banner-actions">
+      <a href="/contact" class="btn btn-white">Get in Touch</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

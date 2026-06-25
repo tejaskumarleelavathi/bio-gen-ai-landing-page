@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages['terms-of-service'].title }}{% endblock %}
+{% block description %}{{ content.meta.pages['terms-of-service'].description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages['terms-of-service'].title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages['terms-of-service'].description }}{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="tos-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">LEG·TERMS·001</span>
+    <h1 id="tos-heading">Terms of Service</h1>
+    <p class="page-hero-sub">The terms governing use of the BioGenAI Solutions website.</p>
+  </div>
+</section>
+
+<div class="container">
+  <div class="legal-content">
+    <div class="legal-placeholder">
+      <p><strong>Legal text pending.</strong> The final Terms of Service should be reviewed and drafted by a qualified attorney. This page template is structurally ready for content to be inserted.</p>
+    </div>
+
+    <h2>Acceptance of Terms</h2>
+    <p>By accessing and using the BioGenAI Solutions website, you accept and agree to be bound by the terms and provision of this agreement.</p>
+
+    <h2>Use of the Website</h2>
+    <p>The content of this website is for general information and professional inquiries only. It is subject to change without notice. Use of any information or materials on this website is at your own risk.</p>
+
+    <h2>Intellectual Property</h2>
+    <p>All content on this website, including text, graphics, and other materials, is the property of BioGenAI Solutions or its content suppliers and is protected by applicable intellectual property laws.</p>
+
+    <h2>Disclaimer</h2>
+    <p>The information contained in this website is for general information purposes only. BioGenAI Solutions makes no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, or suitability of the information.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about these Terms of Service may be directed to <a href="mailto:ernest.bonat@biogenaisolutions.com" style="color:var(--navy)">ernest.bonat@biogenaisolutions.com</a>.</p>
+  </div>
+</div>
+
+{% endblock %}

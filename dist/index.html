@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioGenAI Solutions — Precision AI for Healthcare &amp; Life Sciences</title>
+  <meta name="description" content="AI, Bioinformatics, and Healthcare Technology consulting for providers, biotech, pharma, and research institutions.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type"        content="website">
+  <meta property="og:site_name"   content="BioGenAI Solutions">
+  <meta property="og:title"       content="BioGenAI Solutions — Precision AI for Healthcare &amp; Life Sciences">
+  <meta property="og:description" content="AI, Bioinformatics, and Healthcare Technology consulting for providers, biotech, pharma, and research institutions.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+
+<!-- ════ NAVIGATION ════ -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="BioGenAI Solutions home">
+      <img src="assets/logo.png" alt="BioGenAI Solutions" class="nav-logo-img">
+    </a>
+
+    <button class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-items"
+            aria-label="Toggle navigation">
+      <span class="nav-toggle-icon"></span>
+    </button>
+
+    <ul class="nav-items" id="nav-items" role="list">
+
+      <!-- Home (no mega) -->
+      <li class="nav-item">
+        <a href="/" class="nav-link nav-link--active">Home</a>
+      </li>
+
+      <!-- Solutions (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="solutions">
+        <a href="/solutions" class="nav-link">Solutions</a>
+      </li>
+
+      <!-- Services (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="services">
+        <a href="/services" class="nav-link">Services</a>
+      </li>
+
+      <!-- Research (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="research">
+        <a href="/research" class="nav-link">Research</a>
+      </li>
+
+      <!-- News (no mega) -->
+      <li class="nav-item">
+        <a href="/news" class="nav-link">News</a>
+      </li>
+
+      <!-- Contact (no mega) -->
+      <li class="nav-item">
+        <a href="/contact" class="nav-link">Contact</a>
+      </li>
+
+      <!-- About (mega menu) -->
+      <li class="nav-item nav-item--mega" data-mega="about">
+        <a href="/about" class="nav-link">About</a>
+      </li>
+
+    </ul>
+
+    <div class="nav-lang">
+      <button class="lang-btn" aria-expanded="false" aria-haspopup="listbox" aria-label="Select language">
+        <svg class="lang-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+        EN
+      </button>
+      <ul class="lang-dropdown" role="listbox" aria-label="Language options">
+        <li role="option" aria-selected="true"  data-lang="en" class="lang-option lang-option--active">English</li>
+        <li role="option" aria-selected="false" data-lang="es" class="lang-option lang-option--soon">Español <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="ar" class="lang-option lang-option--soon">العربية <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="fr" class="lang-option lang-option--soon">Français <span class="lang-soon">Soon</span></li>
+        <li role="option" aria-selected="false" data-lang="de" class="lang-option lang-option--soon">Deutsch <span class="lang-soon">Soon</span></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ════ MEGA MENU PANELS (fixed below nav) ════ -->
+
+<!-- Solutions panel -->
+<div class="mega-panel" id="mega-solutions" role="region" aria-label="Solutions menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Explore Solutions</span>
+        <a href="/solutions" class="mega-link-lg">Generative AI Solutions</a>
+        <a href="/solutions" class="mega-link-lg">Agentic AI Systems</a>
+        <a href="/solutions" class="mega-link-lg">RAG Knowledge Systems</a>
+        <hr class="mega-divider">
+        <a href="/solutions" class="mega-link-sm">View all solutions →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Capabilities</span>
+        <a href="/solutions" class="mega-link">LLM Development</a>
+        <a href="/solutions" class="mega-link">Clinical Decision Support</a>
+        <a href="/solutions" class="mega-link">Scientific Literature Mining</a>
+        <a href="/solutions" class="mega-link">Precision Medicine AI</a>
+        <a href="/solutions" class="mega-link">Multi-Agent Pipelines</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Get Started</span>
+        <a href="/contact" class="mega-link">Request a Consultation</a>
+        <a href="/research" class="mega-link">Related Research</a>
+        <a href="/about"   class="mega-link">Our Approach</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Services panel -->
+<div class="mega-panel" id="mega-services" role="region" aria-label="Services menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Our Services</span>
+        <a href="/services" class="mega-link-lg">AI/ML Consulting</a>
+        <a href="/services" class="mega-link-lg">Bioinformatics &amp; Genomics</a>
+        <a href="/services" class="mega-link-lg">Healthcare Interoperability</a>
+        <a href="/services" class="mega-link-lg">Precision Medicine</a>
+        <hr class="mega-divider">
+        <a href="/services" class="mega-link-sm">View all services →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Specializations</span>
+        <a href="/services" class="mega-link">HL7 FHIR Integration</a>
+        <a href="/services" class="mega-link">EHR Connectivity</a>
+        <a href="/services" class="mega-link">Genomic Data Analysis</a>
+        <a href="/services" class="mega-link">Deep Learning Models</a>
+        <a href="/services" class="mega-link">Biostatistics</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Work with Us</span>
+        <a href="/contact" class="mega-link">Start a Project</a>
+        <a href="/about"   class="mega-link">About BioGenAI</a>
+        <a href="/research" class="mega-link">Published Research</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Research panel -->
+<div class="mega-panel" id="mega-research" role="region" aria-label="Research menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Research</span>
+        <a href="/research" class="mega-link-lg">Published Papers</a>
+        <a href="/research" class="mega-link-lg">AI in Biostatistics</a>
+        <a href="/research" class="mega-link-lg">Bioinformatics Work</a>
+        <hr class="mega-divider">
+        <a href="/research" class="mega-link-sm">View all research →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Topics</span>
+        <a href="/research" class="mega-link">Machine Learning</a>
+        <a href="/research" class="mega-link">Genomics &amp; Sequencing</a>
+        <a href="/research" class="mega-link">Computational Biology</a>
+        <a href="/research" class="mega-link">Healthcare AI</a>
+        <a href="/research" class="mega-link">Agentic Systems</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Collaborate</span>
+        <a href="/contact" class="mega-link">Research Inquiries</a>
+        <a href="/about"   class="mega-link">About the Team</a>
+        <a href="/contact" class="mega-link">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About panel -->
+<div class="mega-panel" id="mega-about" role="region" aria-label="About menu">
+  <div class="mega-inner">
+    <div class="mega-cols mega-cols--3">
+      <div class="mega-col">
+        <span class="mega-label">Company</span>
+        <a href="/about" class="mega-link-lg">About BioGenAI</a>
+        <a href="/about" class="mega-link-lg">Vision &amp; Mission</a>
+        <a href="/about" class="mega-link-lg">Our Philosophy</a>
+        <hr class="mega-divider">
+        <a href="/about" class="mega-link-sm">Full company profile →</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Navigate</span>
+        <a href="/solutions" class="mega-link">Solutions</a>
+        <a href="/services"  class="mega-link">Services</a>
+        <a href="/research"  class="mega-link">Research</a>
+        <a href="/news"      class="mega-link">News</a>
+        <a href="/contact"   class="mega-link">Contact</a>
+      </div>
+      <div class="mega-col">
+        <span class="mega-label">Legal</span>
+        <a href="/privacy-policy"   class="mega-link">Privacy Policy</a>
+        <a href="/terms-of-service" class="mega-link">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ MAIN CONTENT ════ -->
+<main id="main-content">
+  
+
+<!-- ════ HERO CAROUSEL (3 slides) ════ -->
+<section class="hero-carousel" aria-label="Hero">
+
+  <!-- Slide 1: Core positioning -->
+  <div class="hero-slide is-active" aria-label="Slide 1 of 3">
+    <div class="container">
+      <div class="hero-slide-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">BioGenAI Solutions</p>
+          <h1>Precision AI<br>for Life Science</h1>
+          <p class="hero-sub">Bridging genomics, bioinformatics, and intelligent systems to accelerate discovery and improve patient outcomes.</p>
+          <div class="hero-actions">
+            <a href="/contact"  class="btn btn-white">Get in Touch</a>
+            <a href="/solutions" class="btn btn-outline-white">Explore Solutions</a>
+          </div>
+        </div>
+        <!-- Genome browser viz: signature element -->
+        <div class="genome-viz" aria-hidden="true" role="presentation">
+          <div class="genome-header">
+            <span class="genome-coord">chr1 : 12,345,678 – 12,356,234</span>
+            <span class="genome-live">LIVE ANALYSIS</span>
+          </div>
+          <div class="genome-tracks">
+            <div class="genome-track">
+              <span class="track-label">ML·MODEL</span>
+              <div class="track-bars">
+                <div class="track-bar" style="width:32%;background:#38B6FF;opacity:.9"></div>
+                <div style="width:6%"></div>
+                <div class="track-bar" style="width:18%;background:#6ECEFF;opacity:.75"></div>
+                <div style="width:4%"></div>
+                <div class="track-bar" style="width:28%;background:#38B6FF;opacity:.85"></div>
+                <div class="genome-scanner"></div>
+              </div>
+            </div>
+            <div class="genome-track">
+              <span class="track-label">GENOMICS</span>
+              <div class="track-bars">
+                <div class="track-bar" style="width:10%;background:#1a6b96;opacity:.8"></div>
+                <div style="width:5%"></div>
+                <div class="track-bar" style="width:38%;background:#38B6FF;opacity:.7"></div>
+                <div style="width:7%"></div>
+                <div class="track-bar" style="width:20%;background:#1a6b96;opacity:.9"></div>
+              </div>
+            </div>
+            <div class="genome-track">
+              <span class="track-label">HL7·FHIR</span>
+              <div class="track-bars">
+                <div class="track-bar" style="width:22%;background:#6ECEFF;opacity:.75"></div>
+                <div style="width:3%"></div>
+                <div class="track-bar" style="width:12%;background:#38B6FF;opacity:.9"></div>
+                <div style="width:8%"></div>
+                <div class="track-bar" style="width:38%;background:#1a6b96;opacity:.7"></div>
+              </div>
+            </div>
+            <div class="genome-track">
+              <span class="track-label">NEURAL·NET</span>
+              <div class="track-bars">
+                <div class="track-bar" style="width:15%;background:#38B6FF;opacity:.6"></div>
+                <div style="width:4%"></div>
+                <div class="track-bar" style="width:28%;background:#1a6b96;opacity:.8"></div>
+                <div style="width:6%"></div>
+                <div class="track-bar" style="width:22%;background:#6ECEFF;opacity:.75"></div>
+              </div>
+            </div>
+            <div class="genome-track">
+              <span class="track-label">RAG·INDEX</span>
+              <div class="track-bars">
+                <div class="track-bar" style="width:40%;background:#38B6FF;opacity:.55"></div>
+                <div style="width:5%"></div>
+                <div class="track-bar" style="width:10%;background:#6ECEFF;opacity:.9"></div>
+                <div style="width:7%"></div>
+                <div class="track-bar" style="width:25%;background:#1a6b96;opacity:.7"></div>
+              </div>
+            </div>
+          </div>
+          <div class="genome-footer">
+            <span>BIOGENAI·ENGINE</span><span>v2.4.1</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 2: Bioinformatics -->
+  <div class="hero-slide" aria-label="Slide 2 of 3">
+    <div class="container">
+      <div class="hero-slide-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Bioinformatics &amp; Genomics</p>
+          <h1>Genomics.<br>Sequencing.<br>Discovery.</h1>
+          <p class="hero-sub">Advanced computational biology pipelines built for the scale and complexity of modern genomic research.</p>
+          <div class="hero-actions">
+            <a href="/services"  class="btn btn-white">Our Services</a>
+            <a href="/research"  class="btn btn-outline-white">View Research</a>
+          </div>
+        </div>
+        <div class="data-nodes" aria-hidden="true">
+          <div class="data-node"><span class="data-node-val">4.2B</span><span class="data-node-label">Base pairs</span></div>
+          <div class="data-node"><span class="data-node-val">98.7%</span><span class="data-node-label">Accuracy</span></div>
+          <div class="data-node"><span class="data-node-val">12ms</span><span class="data-node-label">Query time</span></div>
+          <div class="data-node"><span class="data-node-val">50K+</span><span class="data-node-label">Variants</span></div>
+          <div class="data-node"><span class="data-node-val">WGS</span><span class="data-node-label">Whole genome</span></div>
+          <div class="data-node"><span class="data-node-val">RNA</span><span class="data-node-label">Seq analysis</span></div>
+          <div class="data-node"><span class="data-node-val">CNV</span><span class="data-node-label">Detection</span></div>
+          <div class="data-node"><span class="data-node-val">NGS</span><span class="data-node-label">Pipeline</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3: Healthcare Interoperability -->
+  <div class="hero-slide" aria-label="Slide 3 of 3">
+    <div class="container">
+      <div class="hero-slide-inner">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Healthcare Intelligence</p>
+          <h1>Where Clinical<br>Data Meets AI</h1>
+          <p class="hero-sub">HL7 FHIR integration and AI-powered analytics that unify fragmented healthcare data into actionable intelligence.</p>
+          <div class="hero-actions">
+            <a href="/services"  class="btn btn-white">Healthcare Services</a>
+            <a href="/contact"   class="btn btn-outline-white">Talk to Us</a>
+          </div>
+        </div>
+        <div class="pipeline" aria-hidden="true">
+          <div class="pipeline-row">
+            <span class="pipeline-tag">EHR</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:92%"></div></div>
+            <span class="pipeline-pct">92%</span>
+          </div>
+          <div class="pipeline-row">
+            <span class="pipeline-tag">FHIR</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:88%;animation-delay:.2s"></div></div>
+            <span class="pipeline-pct">88%</span>
+          </div>
+          <div class="pipeline-row">
+            <span class="pipeline-tag">HL7</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:95%;animation-delay:.4s"></div></div>
+            <span class="pipeline-pct">95%</span>
+          </div>
+          <div class="pipeline-row">
+            <span class="pipeline-tag">AI/ML</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:97%;animation-delay:.6s"></div></div>
+            <span class="pipeline-pct">97%</span>
+          </div>
+          <div class="pipeline-row">
+            <span class="pipeline-tag">DICOM</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:79%;animation-delay:.8s"></div></div>
+            <span class="pipeline-pct">79%</span>
+          </div>
+          <div class="pipeline-row">
+            <span class="pipeline-tag">LAB</span>
+            <div class="pipeline-bar"><div class="pipeline-fill" style="width:84%;animation-delay:1s"></div></div>
+            <span class="pipeline-pct">84%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carousel controls -->
+  <div class="hero-controls" role="tablist" aria-label="Slide navigation">
+    <button class="hero-dot is-active" data-slide="0" role="tab" aria-selected="true"  aria-label="Slide 1"></button>
+    <button class="hero-dot"           data-slide="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+    <button class="hero-dot"           data-slide="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+  </div>
+  <button class="hero-arrow hero-arrow--prev" aria-label="Previous slide">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button class="hero-arrow hero-arrow--next" aria-label="Next slide">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+
+</section>
+
+<!-- ════ STATS STRIP ════ -->
+<div class="stats-strip" aria-label="Key statistics">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num">25+</div>
+        <div class="stat-label">Years Software Engineering</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">Years Advanced AI &amp; ML</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">3</div>
+        <div class="stat-label">AI · Bioinformatics · Healthcare</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ CAPABILITIES CAROUSEL (full-width alternating slides) ════ -->
+<section class="section" aria-labelledby="cap-heading">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-label">Core Capabilities</span>
+      <h2 id="cap-heading">What We Do</h2>
+      <p>Purpose-built AI solutions for the complexity of healthcare and life science.</p>
+    </div>
+
+    <div class="cap-carousel" aria-roledescription="carousel" aria-label="Capabilities">
+
+      <!-- Slide 1 -->
+      <div class="cap-slide is-active container" aria-label="Capability 1 of 3">
+        <div>
+          <p class="cap-slide-num">01 / 03</p>
+          <h2>Generative AI &amp; Agentic Systems</h2>
+          <p>Custom LLM applications, RAG architectures, and autonomous multi-agent pipelines built for healthcare and life science workflows — from clinical decision support to intelligent document processing.</p>
+          <a href="/solutions" class="btn btn-navy">Explore Solutions</a>
+        </div>
+        <div class="cap-visual">
+          <div class="cap-visual-inner">
+            <div style="display:flex;flex-direction:column;gap:.75rem">
+              
+              <div style="display:flex;align-items:center;gap:.75rem">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:3rem;flex-shrink:0">LLM</span>
+                <div style="flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden">
+                  <div style="height:100%;width:78%;background:#0B3D59;border-radius:4px"></div>
+                </div>
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:2.5rem;text-align:right">78%</span>
+              </div>
+              
+              <div style="display:flex;align-items:center;gap:.75rem">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:3rem;flex-shrink:0">RAG</span>
+                <div style="flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden">
+                  <div style="height:100%;width:92%;background:#2EAD7D;border-radius:4px"></div>
+                </div>
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:2.5rem;text-align:right">92%</span>
+              </div>
+              
+              <div style="display:flex;align-items:center;gap:.75rem">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:3rem;flex-shrink:0">AGENT</span>
+                <div style="flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden">
+                  <div style="height:100%;width:65%;background:#0f4f72;border-radius:4px"></div>
+                </div>
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:2.5rem;text-align:right">65%</span>
+              </div>
+              
+              <div style="display:flex;align-items:center;gap:.75rem">
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:3rem;flex-shrink:0">EMBED</span>
+                <div style="flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden">
+                  <div style="height:100%;width:84%;background:#228f65;border-radius:4px"></div>
+                </div>
+                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:2.5rem;text-align:right">84%</span>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="cap-slide container" aria-label="Capability 2 of 3">
+        <div>
+          <p class="cap-slide-num">02 / 03</p>
+          <h2>Bioinformatics &amp; Genomics</h2>
+          <p>Computational biology pipelines for genomic data analysis, variant calling, gene expression profiling, and multi-omics integration using state-of-the-art ML approaches.</p>
+          <a href="/services" class="btn btn-navy">Our Services</a>
+        </div>
+        <div class="cap-visual">
+          <div class="cap-visual-inner" style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem">
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#0B3D59;letter-spacing:.06em;display:block;margin-bottom:.25rem">WGS</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#38B6FF;letter-spacing:.06em;display:block;margin-bottom:.25rem">RNA-Seq</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#0f4f72;letter-spacing:.06em;display:block;margin-bottom:.25rem">ChIP-Seq</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#1A9AEE;letter-spacing:.06em;display:block;margin-bottom:.25rem">Variant</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#0B3D59;letter-spacing:.06em;display:block;margin-bottom:.25rem">GWAS</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
+              <span style="font-family:var(--font-mono);font-size:.7rem;color:#38B6FF;letter-spacing:.06em;display:block;margin-bottom:.25rem">scRNA</span>
+              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="cap-slide container" aria-label="Capability 3 of 3">
+        <div>
+          <p class="cap-slide-num">03 / 03</p>
+          <h2>Healthcare Interoperability</h2>
+          <p>HL7 FHIR integration, EHR connectivity, and healthcare data engineering to unify fragmented clinical data sources into analytics-ready infrastructure powered by responsible AI.</p>
+          <a href="/contact" class="btn btn-navy">Get in Touch</a>
+        </div>
+        <div class="cap-visual">
+          <div class="cap-visual-inner" style="display:flex;flex-direction:column;gap:.5rem">
+            
+            <div style="display:flex;align-items:center;gap:.75rem">
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">HL7 v2/v3</span>
+              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
+                <div style="height:100%;width:95%;background:var(--green);border-radius:3px"></div>
+              </div>
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">95%</span>
+            </div>
+            
+            <div style="display:flex;align-items:center;gap:.75rem">
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">FHIR R4</span>
+              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
+                <div style="height:100%;width:92%;background:var(--green);border-radius:3px"></div>
+              </div>
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">92%</span>
+            </div>
+            
+            <div style="display:flex;align-items:center;gap:.75rem">
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">DICOM</span>
+              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
+                <div style="height:100%;width:78%;background:var(--green);border-radius:3px"></div>
+              </div>
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">78%</span>
+            </div>
+            
+            <div style="display:flex;align-items:center;gap:.75rem">
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">CDA</span>
+              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
+                <div style="height:100%;width:88%;background:var(--green);border-radius:3px"></div>
+              </div>
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">88%</span>
+            </div>
+            
+            <div style="display:flex;align-items:center;gap:.75rem">
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">ICD-10</span>
+              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
+                <div style="height:100%;width:96%;background:var(--green);border-radius:3px"></div>
+              </div>
+              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">96%</span>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cap carousel nav -->
+    <div class="cap-nav">
+      <div class="cap-dots" role="tablist" aria-label="Capability slides">
+        <button class="cap-dot is-active" data-cap="0" role="tab" aria-selected="true"  aria-label="Slide 1"></button>
+        <button class="cap-dot"           data-cap="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+        <button class="cap-dot"           data-cap="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+      </div>
+      <div class="cap-arrows">
+        <button class="carousel-arrow cap-prev" aria-label="Previous capability">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel-arrow cap-next" aria-label="Next capability">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════ DOMAINS SERVED CAROUSEL ════ -->
+<section class="section section--surface" aria-labelledby="domains-heading">
+  <div class="container">
+    <div class="section-hd" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:2rem">
+      <div>
+        <span class="section-label">Who We Serve</span>
+        <h2 id="domains-heading">Domains</h2>
+      </div>
+      <div class="carousel-arrows">
+        <button class="carousel-arrow domain-prev" aria-label="Previous">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel-arrow domain-next" aria-label="Next">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="domain-carousel">
+      <div class="domain-track-wrap">
+        <div class="domain-track" id="domain-track">
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <h3>Healthcare Providers</h3>
+            <p>Hospitals, health systems, and integrated delivery networks seeking AI-powered clinical insights and interoperability.</p>
+          </div>
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            <h3>Biotech Companies</h3>
+            <p>Drug discovery, diagnostics, and genomics companies accelerating research through machine learning and AI platforms.</p>
+          </div>
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M4.93 4.93l1.41 1.41M19.07 19.07l-1.41-1.41M4.93 19.07l1.41-1.41M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+            <h3>Pharmaceutical</h3>
+            <p>Clinical trial optimization, pharmacovigilance, and drug development workflows enhanced by responsible AI.</p>
+          </div>
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <h3>Research Institutions</h3>
+            <p>Universities, medical centers, and national labs applying AI to advance scientific understanding and discovery.</p>
+          </div>
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            <h3>Life Science Enterprises</h3>
+            <p>Large organizations requiring scalable AI infrastructure for complex scientific and operational data challenges.</p>
+          </div>
+
+          <div class="domain-card">
+            <svg class="domain-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <h3>Payers &amp; Insurers</h3>
+            <p>Health plans and managed care organizations using AI to improve outcomes prediction and care management.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ RESEARCH SPOTLIGHT ════ -->
+
+<section class="section" aria-labelledby="research-spotlight-heading">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-label">Published Research</span>
+      <h2 id="research-spotlight-heading">Featured Work</h2>
+      <p>Advancing the scientific community through peer-reviewed research.</p>
+    </div>
+    <div class="research-list">
+      
+      <div class="research-item">
+        <span class="research-idx">01</span>
+        <div>
+          <p class="research-title">Artificial Intelligence Applications in Biostatistics, Bioinformatics and Computational Biology</p>
+          <p class="research-author">Ernest Bonat, Ph.D.</p>
+          <a href="https://ernest-bonat.medium.com/machine-learning-applications-in-genomics-life-sciences-by-ernest-bonat-ph-d-83598e67ccbc" target="_blank" rel="noopener noreferrer" class="research-link">
+            Read Paper
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+
+<!-- ════ CTA ════ -->
+<section class="cta-banner" aria-labelledby="cta-heading">
+  <div class="container">
+    <h2 id="cta-heading">Ready to Advance Your Research?</h2>
+    <p>Partner with BioGenAI Solutions to unlock the full potential of AI, genomics, and precision medicine for your organization.</p>
+    <div class="cta-actions">
+      <a href="/contact" class="btn btn-white">Contact Us</a>
+      <a href="/about"   class="btn btn-outline-white">Learn More</a>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<!-- ════ FOOTER ════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="BioGenAI Solutions" class="footer-logo-img">
+        <p class="footer-tagline">Precision AI for Healthcare &amp; Life Sciences</p>
+      </div>
+      <div>
+        <p class="footer-col-label">Legal</p>
+        <ul class="footer-links">
+          
+          <li><a href="/privacy-policy" class="footer-link">Privacy Policy</a></li>
+          
+          <li><a href="/terms-of-service" class="footer-link">Terms of Service</a></li>
+          
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-label">Company</p>
+        <ul class="footer-links">
+          
+          <li><a href="#" class="footer-link">More…</a></li>
+          
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2026 BioGenAI Solutions. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

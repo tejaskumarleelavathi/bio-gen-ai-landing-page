@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}{{ content.meta.pages.solutions.title }}{% endblock %}
+{% block description %}{{ content.meta.pages.solutions.description }}{% endblock %}
+{% block og_title %}{{ content.meta.pages.solutions.title }}{% endblock %}
+{% block og_desc %}{{ content.meta.pages.solutions.description }}{% endblock %}
+
+{% block content %}
+
+<section class="page-hero" aria-labelledby="solutions-heading">
+  <div class="container page-hero-inner">
+    <span class="section-eyebrow">GEN·SOL·001</span>
+    <h1 id="solutions-heading">Solutions</h1>
+    <p class="page-hero-sub">Intelligent AI solutions purpose-built for the complexity of healthcare and life science organizations.</p>
+  </div>
+</section>
+
+<section class="section" aria-label="Solutions list">
+  <div class="container">
+    {% if content.solutions %}
+    <div class="cards-grid">
+      {% for sol in content.solutions %}
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>{{ sol.title }}</h3>
+        <p>{{ sol.description }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <p>Solutions content is coming soon.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="cta-banner" aria-labelledby="sol-cta-heading">
+  <div class="container cta-banner-inner">
+    <h2 id="sol-cta-heading">Looking for a Custom Solution?</h2>
+    <p>Every engagement starts with understanding your specific scientific and business context.</p>
+    <div class="cta-banner-actions">
+      <a href="/contact" class="btn btn-white">Start a Conversation</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
