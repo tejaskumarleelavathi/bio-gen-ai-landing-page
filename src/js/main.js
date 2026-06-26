@@ -3,6 +3,20 @@
   'use strict';
 
   /* ══════════════════════════════
+     THEME TOGGLE
+  ══════════════════════════════ */
+  const themeToggle = document.getElementById('theme-toggle');
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme');
+      const next    = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('biogenai-theme', next);
+    });
+  }
+
+
+  /* ══════════════════════════════
      MOBILE NAV
   ══════════════════════════════ */
   const navToggle = document.querySelector('.nav-toggle');
