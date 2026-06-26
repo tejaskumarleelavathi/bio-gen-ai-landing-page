@@ -7,178 +7,162 @@
 
 {% block content %}
 
-<!-- ════ HERO CAROUSEL (3 slides) ════ -->
-<section class="hero-carousel" aria-label="Hero">
+<!-- ════ HERO ════ -->
+<section class="hero-section" aria-label="Hero">
+  <div class="hero-glow hero-glow--1" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow--2" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-frame">
+      <div class="hero-frame-inner">
+        <div class="hero-body">
 
-  <!-- Slide 1: Core positioning -->
-  <div class="hero-slide is-active" aria-label="Slide 1 of 3">
-    <div class="container">
-      <div class="hero-slide-inner">
-        <div class="hero-content">
-          <p class="hero-eyebrow">BioGenAI Solutions</p>
-          <h1>Precision AI<br>for Life Science</h1>
-          <p class="hero-sub">Bridging genomics, bioinformatics, and intelligent systems to accelerate discovery and improve patient outcomes.</p>
-          <div class="hero-actions">
-            <a href="/contact"  class="btn btn-white">Get in Touch</a>
-            <a href="/solutions" class="btn btn-outline-white">Explore Solutions</a>
+          <!-- Left: text -->
+          <div class="hero-content">
+            <span class="hero-eyebrow">Healthcare Intelligence</span>
+            <h1>Where Clinical<br>Data Meets AI</h1>
+            <p class="hero-sub">HL7 FHIR integration and AI-powered analytics that unify fragmented healthcare data into actionable intelligence.</p>
+            <p class="hero-sub-2">A premium, fully-integrated, enterprise healthcare AI platform.</p>
+            <div class="hero-actions">
+              <a href="/services"  class="btn btn-glass">Healthcare Services</a>
+              <a href="/contact"   class="btn btn-outline-white">Talk to Us</a>
+            </div>
           </div>
+
+          <!-- Right: isometric data viz card -->
+          <div class="hero-viz-wrap">
+            <div class="hero-viz-card" aria-hidden="true" role="presentation">
+              <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <!-- Center glow -->
+                  <radialGradient id="cg" cx="50%" cy="50%" r="45%">
+                    <stop offset="0%"   stop-color="rgba(45,127,249,0.18)"/>
+                    <stop offset="100%" stop-color="rgba(45,127,249,0)"/>
+                  </radialGradient>
+                  <!-- Purple glow (AI node) -->
+                  <radialGradient id="pg" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%"   stop-color="rgba(168,59,247,0.22)"/>
+                    <stop offset="100%" stop-color="rgba(168,59,247,0)"/>
+                  </radialGradient>
+                  <!-- Orange glow -->
+                  <radialGradient id="og" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%"   stop-color="rgba(255,138,0,0.18)"/>
+                    <stop offset="100%" stop-color="rgba(255,138,0,0)"/>
+                  </radialGradient>
+                  <!-- Pink glow -->
+                  <radialGradient id="pkg" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%"   stop-color="rgba(255,59,139,0.16)"/>
+                    <stop offset="100%" stop-color="rgba(255,59,139,0)"/>
+                  </radialGradient>
+                  <!-- Cyan glow -->
+                  <radialGradient id="cyg" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%"   stop-color="rgba(56,182,255,0.18)"/>
+                    <stop offset="100%" stop-color="rgba(56,182,255,0)"/>
+                  </radialGradient>
+                </defs>
+
+                <!-- Top status bar -->
+                <rect x="0" y="0" width="400" height="30" fill="rgba(255,255,255,0.025)" rx="0"/>
+                <circle cx="16" cy="15" r="3.5" fill="rgba(255,59,139,0.55)"/>
+                <circle cx="27" cy="15" r="3.5" fill="rgba(255,138,0,0.55)"/>
+                <circle cx="38" cy="15" r="3.5" fill="rgba(56,182,255,0.55)"/>
+                <text x="54" y="20" font-size="7.5" fill="rgba(255,255,255,0.18)" font-family="Arial" letter-spacing="0.08em">BIOGENAI · DATA MESH · v2.4.1</text>
+                <circle cx="385" cy="15" r="3" fill="rgba(56,182,255,0.9)"/>
+                <text x="376" y="20" font-size="6.5" fill="rgba(56,182,255,0.75)" font-family="Arial" text-anchor="end">LIVE</text>
+
+                <!-- Subtle grid lines -->
+                <line x1="0" y1="75"  x2="400" y2="75"  stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                <line x1="0" y1="150" x2="400" y2="150" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                <line x1="0" y1="225" x2="400" y2="225" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                <line x1="100" y1="30" x2="100" y2="270" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                <line x1="200" y1="30" x2="200" y2="270" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                <line x1="300" y1="30" x2="300" y2="270" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+
+                <!-- Ambient glows -->
+                <ellipse cx="200" cy="155" rx="90"  ry="60"  fill="url(#cg)"/>
+                <ellipse cx="308" cy="92"  rx="46"  ry="36"  fill="url(#pg)"/>
+                <ellipse cx="100" cy="82"  rx="38"  ry="30"  fill="url(#cyg)"/>
+                <ellipse cx="316" cy="218" rx="40"  ry="30"  fill="url(#pkg)"/>
+                <ellipse cx="90"  cy="210" rx="38"  ry="28"  fill="url(#og)"/>
+
+                <!-- Connection curves (draw before nodes) -->
+                <!-- Center → AI Engine -->
+                <path d="M218 142 C255 120 280 100 292 95" stroke="rgba(168,59,247,0.45)" stroke-width="1.2" fill="none" stroke-dasharray="0"/>
+                <!-- Center → Genomics -->
+                <path d="M183 141 C152 116 126 92 113 84" stroke="rgba(56,182,255,0.45)" stroke-width="1.2" fill="none"/>
+                <!-- Center → EHR -->
+                <path d="M215 165 C258 183 292 206 305 214" stroke="rgba(255,59,139,0.38)" stroke-width="1.2" fill="none"/>
+                <!-- Center → Clinical AI -->
+                <path d="M183 165 C148 181 114 200 103 207" stroke="rgba(255,138,0,0.38)" stroke-width="1.2" fill="none"/>
+                <!-- AI Engine → EHR (secondary) -->
+                <path d="M316 106 C320 150 322 180 316 208" stroke="rgba(168,59,247,0.18)" stroke-width="0.75" fill="none" stroke-dasharray="4 3"/>
+                <!-- Genomics → Clinical AI (secondary) -->
+                <path d="M96 96 C90 140 88 175 91 200" stroke="rgba(56,182,255,0.16)" stroke-width="0.75" fill="none" stroke-dasharray="4 3"/>
+
+                <!-- ── Central node: HL7 FHIR ── -->
+                <circle cx="200" cy="153" r="30" fill="rgba(45,127,249,0.08)" stroke="rgba(45,127,249,0.2)" stroke-width="1"/>
+                <circle cx="200" cy="153" r="20" fill="rgba(45,127,249,0.12)" stroke="rgba(45,127,249,0.45)" stroke-width="1.5"/>
+                <circle cx="200" cy="153" r="10" fill="rgba(45,127,249,0.6)"/>
+                <circle cx="200" cy="153" r="5"  fill="#2D7FF9"/>
+                <!-- Label -->
+                <rect x="164" y="178" width="72" height="20" rx="4" fill="rgba(13,17,23,0.85)" stroke="rgba(45,127,249,0.4)" stroke-width="0.75"/>
+                <text x="200" y="191" text-anchor="middle" font-size="7.5" fill="rgba(56,182,255,0.95)" font-family="Arial" letter-spacing="0.06em">HL7 · FHIR</text>
+
+                <!-- ── AI Engine node (upper right) ── -->
+                <circle cx="308" cy="92" r="22" fill="rgba(168,59,247,0.06)" stroke="rgba(168,59,247,0.18)" stroke-width="1"/>
+                <circle cx="308" cy="92" r="14" fill="rgba(168,59,247,0.12)" stroke="rgba(168,59,247,0.5)" stroke-width="1.5"/>
+                <circle cx="308" cy="92" r="7"  fill="rgba(168,59,247,0.65)"/>
+                <circle cx="308" cy="92" r="3.5" fill="#A83BF7"/>
+                <!-- Label -->
+                <rect x="273" y="108" width="70" height="18" rx="3.5" fill="rgba(13,17,23,0.85)" stroke="rgba(168,59,247,0.38)" stroke-width="0.75"/>
+                <text x="308" y="120" text-anchor="middle" font-size="7" fill="rgba(168,59,247,0.9)" font-family="Arial" letter-spacing="0.07em">AI ENGINE</text>
+
+                <!-- ── Genomics node (upper left) ── -->
+                <circle cx="100" cy="82" r="20" fill="rgba(56,182,255,0.06)" stroke="rgba(56,182,255,0.18)" stroke-width="1"/>
+                <circle cx="100" cy="82" r="13" fill="rgba(56,182,255,0.12)" stroke="rgba(56,182,255,0.5)" stroke-width="1.5"/>
+                <circle cx="100" cy="82" r="6.5" fill="rgba(56,182,255,0.6)"/>
+                <circle cx="100" cy="82" r="3"   fill="#38B6FF"/>
+                <!-- Label -->
+                <rect x="62" y="98" width="76" height="18" rx="3.5" fill="rgba(13,17,23,0.85)" stroke="rgba(56,182,255,0.38)" stroke-width="0.75"/>
+                <text x="100" y="110" text-anchor="middle" font-size="7" fill="rgba(56,182,255,0.9)" font-family="Arial" letter-spacing="0.07em">GENOMICS</text>
+
+                <!-- ── EHR node (lower right) ── -->
+                <circle cx="316" cy="218" r="20" fill="rgba(255,59,139,0.06)" stroke="rgba(255,59,139,0.16)" stroke-width="1"/>
+                <circle cx="316" cy="218" r="13" fill="rgba(255,59,139,0.1)"  stroke="rgba(255,59,139,0.44)" stroke-width="1.5"/>
+                <circle cx="316" cy="218" r="6.5" fill="rgba(255,59,139,0.55)"/>
+                <circle cx="316" cy="218" r="3"   fill="#FF3B8B"/>
+                <!-- Label -->
+                <rect x="280" y="234" width="72" height="18" rx="3.5" fill="rgba(13,17,23,0.85)" stroke="rgba(255,59,139,0.35)" stroke-width="0.75"/>
+                <text x="316" y="246" text-anchor="middle" font-size="7" fill="rgba(255,59,139,0.9)" font-family="Arial" letter-spacing="0.07em">EHR · EMR</text>
+
+                <!-- ── Clinical AI node (lower left) ── -->
+                <circle cx="90" cy="210" r="20" fill="rgba(255,138,0,0.06)" stroke="rgba(255,138,0,0.16)" stroke-width="1"/>
+                <circle cx="90" cy="210" r="13" fill="rgba(255,138,0,0.1)"  stroke="rgba(255,138,0,0.42)" stroke-width="1.5"/>
+                <circle cx="90" cy="210" r="6.5" fill="rgba(255,138,0,0.55)"/>
+                <circle cx="90" cy="210" r="3"   fill="#FF8A00"/>
+                <!-- Label -->
+                <rect x="50" y="226" width="80" height="18" rx="3.5" fill="rgba(13,17,23,0.85)" stroke="rgba(255,138,0,0.35)" stroke-width="0.75"/>
+                <text x="90" y="238" text-anchor="middle" font-size="7" fill="rgba(255,138,0,0.9)" font-family="Arial" letter-spacing="0.07em">CLINICAL AI</text>
+
+                <!-- Bottom bar -->
+                <rect x="0" y="270" width="400" height="30" fill="rgba(255,255,255,0.02)" rx="0"/>
+                <text x="14" y="288" font-size="6.5" fill="rgba(255,255,255,0.12)" font-family="Arial" letter-spacing="0.05em">ENTERPRISE · HEALTHCARE MESH</text>
+                <text x="386" y="288" font-size="6.5" fill="rgba(255,255,255,0.1)" font-family="Arial" text-anchor="end" letter-spacing="0.04em">256-bit AES · HIPAA COMPLIANT</text>
+              </svg>
+            </div>
+
+            <!-- Slide dots below viz -->
+            <div class="hero-dots" aria-hidden="true">
+              <button class="hero-dot is-active" aria-label="Indicator 1"></button>
+              <button class="hero-dot" aria-label="Indicator 2"></button>
+              <button class="hero-dot" aria-label="Indicator 3"></button>
+            </div>
+          </div>
+
         </div>
-        <!-- Genome browser viz: signature element -->
-        <div class="genome-viz" aria-hidden="true" role="presentation">
-          <div class="genome-header">
-            <span class="genome-coord">chr1 : 12,345,678 – 12,356,234</span>
-            <span class="genome-live">LIVE ANALYSIS</span>
-          </div>
-          <div class="genome-tracks">
-            <div class="genome-track">
-              <span class="track-label">ML·MODEL</span>
-              <div class="track-bars">
-                <div class="track-bar" style="width:32%;background:#38B6FF;opacity:.9"></div>
-                <div style="width:6%"></div>
-                <div class="track-bar" style="width:18%;background:#6ECEFF;opacity:.75"></div>
-                <div style="width:4%"></div>
-                <div class="track-bar" style="width:28%;background:#38B6FF;opacity:.85"></div>
-                <div class="genome-scanner"></div>
-              </div>
-            </div>
-            <div class="genome-track">
-              <span class="track-label">GENOMICS</span>
-              <div class="track-bars">
-                <div class="track-bar" style="width:10%;background:#1a6b96;opacity:.8"></div>
-                <div style="width:5%"></div>
-                <div class="track-bar" style="width:38%;background:#38B6FF;opacity:.7"></div>
-                <div style="width:7%"></div>
-                <div class="track-bar" style="width:20%;background:#1a6b96;opacity:.9"></div>
-              </div>
-            </div>
-            <div class="genome-track">
-              <span class="track-label">HL7·FHIR</span>
-              <div class="track-bars">
-                <div class="track-bar" style="width:22%;background:#6ECEFF;opacity:.75"></div>
-                <div style="width:3%"></div>
-                <div class="track-bar" style="width:12%;background:#38B6FF;opacity:.9"></div>
-                <div style="width:8%"></div>
-                <div class="track-bar" style="width:38%;background:#1a6b96;opacity:.7"></div>
-              </div>
-            </div>
-            <div class="genome-track">
-              <span class="track-label">NEURAL·NET</span>
-              <div class="track-bars">
-                <div class="track-bar" style="width:15%;background:#38B6FF;opacity:.6"></div>
-                <div style="width:4%"></div>
-                <div class="track-bar" style="width:28%;background:#1a6b96;opacity:.8"></div>
-                <div style="width:6%"></div>
-                <div class="track-bar" style="width:22%;background:#6ECEFF;opacity:.75"></div>
-              </div>
-            </div>
-            <div class="genome-track">
-              <span class="track-label">RAG·INDEX</span>
-              <div class="track-bars">
-                <div class="track-bar" style="width:40%;background:#38B6FF;opacity:.55"></div>
-                <div style="width:5%"></div>
-                <div class="track-bar" style="width:10%;background:#6ECEFF;opacity:.9"></div>
-                <div style="width:7%"></div>
-                <div class="track-bar" style="width:25%;background:#1a6b96;opacity:.7"></div>
-              </div>
-            </div>
-          </div>
-          <div class="genome-footer">
-            <span>BIOGENAI·ENGINE</span><span>v2.4.1</span>
-          </div>
-        </div>
+        <div class="hero-star" aria-hidden="true">✦</div>
       </div>
     </div>
   </div>
-
-  <!-- Slide 2: Bioinformatics -->
-  <div class="hero-slide" aria-label="Slide 2 of 3">
-    <div class="container">
-      <div class="hero-slide-inner">
-        <div class="hero-content">
-          <p class="hero-eyebrow">Bioinformatics &amp; Genomics</p>
-          <h1>Genomics.<br>Sequencing.<br>Discovery.</h1>
-          <p class="hero-sub">Advanced computational biology pipelines built for the scale and complexity of modern genomic research.</p>
-          <div class="hero-actions">
-            <a href="/services"  class="btn btn-white">Our Services</a>
-            <a href="/research"  class="btn btn-outline-white">View Research</a>
-          </div>
-        </div>
-        <div class="data-nodes" aria-hidden="true">
-          <div class="data-node"><span class="data-node-val">4.2B</span><span class="data-node-label">Base pairs</span></div>
-          <div class="data-node"><span class="data-node-val">98.7%</span><span class="data-node-label">Accuracy</span></div>
-          <div class="data-node"><span class="data-node-val">12ms</span><span class="data-node-label">Query time</span></div>
-          <div class="data-node"><span class="data-node-val">50K+</span><span class="data-node-label">Variants</span></div>
-          <div class="data-node"><span class="data-node-val">WGS</span><span class="data-node-label">Whole genome</span></div>
-          <div class="data-node"><span class="data-node-val">RNA</span><span class="data-node-label">Seq analysis</span></div>
-          <div class="data-node"><span class="data-node-val">CNV</span><span class="data-node-label">Detection</span></div>
-          <div class="data-node"><span class="data-node-val">NGS</span><span class="data-node-label">Pipeline</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Slide 3: Healthcare Interoperability -->
-  <div class="hero-slide" aria-label="Slide 3 of 3">
-    <div class="container">
-      <div class="hero-slide-inner">
-        <div class="hero-content">
-          <p class="hero-eyebrow">Healthcare Intelligence</p>
-          <h1>Where Clinical<br>Data Meets AI</h1>
-          <p class="hero-sub">HL7 FHIR integration and AI-powered analytics that unify fragmented healthcare data into actionable intelligence.</p>
-          <div class="hero-actions">
-            <a href="/services"  class="btn btn-white">Healthcare Services</a>
-            <a href="/contact"   class="btn btn-outline-white">Talk to Us</a>
-          </div>
-        </div>
-        <div class="pipeline" aria-hidden="true">
-          <div class="pipeline-row">
-            <span class="pipeline-tag">EHR</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:92%"></div></div>
-            <span class="pipeline-pct">92%</span>
-          </div>
-          <div class="pipeline-row">
-            <span class="pipeline-tag">FHIR</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:88%;animation-delay:.2s"></div></div>
-            <span class="pipeline-pct">88%</span>
-          </div>
-          <div class="pipeline-row">
-            <span class="pipeline-tag">HL7</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:95%;animation-delay:.4s"></div></div>
-            <span class="pipeline-pct">95%</span>
-          </div>
-          <div class="pipeline-row">
-            <span class="pipeline-tag">AI/ML</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:97%;animation-delay:.6s"></div></div>
-            <span class="pipeline-pct">97%</span>
-          </div>
-          <div class="pipeline-row">
-            <span class="pipeline-tag">DICOM</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:79%;animation-delay:.8s"></div></div>
-            <span class="pipeline-pct">79%</span>
-          </div>
-          <div class="pipeline-row">
-            <span class="pipeline-tag">LAB</span>
-            <div class="pipeline-bar"><div class="pipeline-fill" style="width:84%;animation-delay:1s"></div></div>
-            <span class="pipeline-pct">84%</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Carousel controls -->
-  <div class="hero-controls" role="tablist" aria-label="Slide navigation">
-    <button class="hero-dot is-active" data-slide="0" role="tab" aria-selected="true"  aria-label="Slide 1"></button>
-    <button class="hero-dot"           data-slide="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
-    <button class="hero-dot"           data-slide="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
-  </div>
-  <button class="hero-arrow hero-arrow--prev" aria-label="Previous slide">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-  </button>
-  <button class="hero-arrow hero-arrow--next" aria-label="Next slide">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-  </button>
-
 </section>
 
 <!-- ════ STATS STRIP ════ -->
@@ -186,22 +170,22 @@
   <div class="container">
     <div class="stats-grid">
       <div class="stat-item">
-        <div class="stat-num">25+</div>
-        <div class="stat-label">Years Software Engineering</div>
+        <span class="stat-num">25+</span>
+        <span class="stat-label">Years Software Engineering</span>
       </div>
       <div class="stat-item">
-        <div class="stat-num">8+</div>
-        <div class="stat-label">Years Advanced AI &amp; ML</div>
+        <span class="stat-num">8+</span>
+        <span class="stat-label">Years Advanced AI &amp; ML</span>
       </div>
       <div class="stat-item">
-        <div class="stat-num">3</div>
-        <div class="stat-label">AI · Bioinformatics · Healthcare</div>
+        <span class="stat-num">3</span>
+        <span class="stat-label">AI · Bioinformatics · Healthcare</span>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ════ CAPABILITIES CAROUSEL (full-width alternating slides) ════ -->
+<!-- ════ CAPABILITIES CAROUSEL ════ -->
 <section class="section" aria-labelledby="cap-heading">
   <div class="container">
     <div class="section-hd">
@@ -213,7 +197,7 @@
     <div class="cap-carousel" aria-roledescription="carousel" aria-label="Capabilities">
 
       <!-- Slide 1 -->
-      <div class="cap-slide is-active container" aria-label="Capability 1 of 3">
+      <div class="cap-slide is-active" aria-label="Capability 1 of 3">
         <div>
           <p class="cap-slide-num">01 / 03</p>
           <h2>Generative AI &amp; Agentic Systems</h2>
@@ -222,23 +206,13 @@
         </div>
         <div class="cap-visual">
           <div class="cap-visual-inner">
-            <div style="display:flex;flex-direction:column;gap:.75rem">
-              {% for row in [['LLM', '0B3D59', 78], ['RAG', '2EAD7D', 92], ['AGENT', '0f4f72', 65], ['EMBED', '228f65', 84]] %}
-              <div style="display:flex;align-items:center;gap:.75rem">
-                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:3rem;flex-shrink:0">{{ row[0] }}</span>
-                <div style="flex:1;height:8px;background:var(--border-light);border-radius:4px;overflow:hidden">
-                  <div style="height:100%;width:{{ row[2] }}%;background:#{{ row[1] }};border-radius:4px"></div>
-                </div>
-                <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:2.5rem;text-align:right">{{ row[2] }}%</span>
-              </div>
-              {% endfor %}
-            </div>
+            <p class="empty-state-label">[Capability Content To Be Displayed]</p>
           </div>
         </div>
       </div>
 
       <!-- Slide 2 -->
-      <div class="cap-slide container" aria-label="Capability 2 of 3">
+      <div class="cap-slide" aria-label="Capability 2 of 3">
         <div>
           <p class="cap-slide-num">02 / 03</p>
           <h2>Bioinformatics &amp; Genomics</h2>
@@ -246,19 +220,14 @@
           <a href="/services" class="btn btn-navy">Our Services</a>
         </div>
         <div class="cap-visual">
-          <div class="cap-visual-inner" style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem">
-            {% for item in [['WGS', '#0B3D59'], ['RNA-Seq', '#38B6FF'], ['ChIP-Seq', '#0f4f72'], ['Variant', '#1A9AEE'], ['GWAS', '#0B3D59'], ['scRNA', '#38B6FF']] %}
-            <div style="padding:.875rem;background:var(--navy);border-radius:var(--radius-sm);text-align:center">
-              <span style="font-family:var(--font-mono);font-size:.7rem;color:{{ item[1] }};letter-spacing:.06em;display:block;margin-bottom:.25rem">{{ item[0] }}</span>
-              <span style="font-size:.65rem;color:rgba(255,255,255,.35)">Active</span>
-            </div>
-            {% endfor %}
+          <div class="cap-visual-inner">
+            <p class="empty-state-label">[Capability Content To Be Displayed]</p>
           </div>
         </div>
       </div>
 
       <!-- Slide 3 -->
-      <div class="cap-slide container" aria-label="Capability 3 of 3">
+      <div class="cap-slide" aria-label="Capability 3 of 3">
         <div>
           <p class="cap-slide-num">03 / 03</p>
           <h2>Healthcare Interoperability</h2>
@@ -266,16 +235,8 @@
           <a href="/contact" class="btn btn-navy">Get in Touch</a>
         </div>
         <div class="cap-visual">
-          <div class="cap-visual-inner" style="display:flex;flex-direction:column;gap:.5rem">
-            {% for item in [['HL7 v2/v3', 95], ['FHIR R4', 92], ['DICOM', 78], ['CDA', 88], ['ICD-10', 96]] %}
-            <div style="display:flex;align-items:center;gap:.75rem">
-              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light);width:5.5rem;flex-shrink:0">{{ item[0] }}</span>
-              <div style="flex:1;height:6px;background:var(--border-light);border-radius:3px;overflow:hidden">
-                <div style="height:100%;width:{{ item[1] }}%;background:var(--green);border-radius:3px"></div>
-              </div>
-              <span style="font-family:var(--font-mono);font-size:.65rem;color:var(--ink-light)">{{ item[1] }}%</span>
-            </div>
-            {% endfor %}
+          <div class="cap-visual-inner">
+            <p class="empty-state-label">[Capability Content To Be Displayed]</p>
           </div>
         </div>
       </div>
@@ -366,8 +327,7 @@
   </div>
 </section>
 
-<!-- ════ RESEARCH SPOTLIGHT ════ -->
-{% if content.research_papers %}
+<!-- ════ FEATURED WORK ════ -->
 <section class="section" aria-labelledby="research-spotlight-heading">
   <div class="container">
     <div class="section-hd">
@@ -375,38 +335,56 @@
       <h2 id="research-spotlight-heading">Featured Work</h2>
       <p>Advancing the scientific community through peer-reviewed research.</p>
     </div>
-    <div class="research-list">
-      {% for paper in content.research_papers[:2] %}
-      <div class="research-item">
-        <span class="research-idx">{{ '%02d'|format(loop.index) }}</span>
-        <div>
-          <p class="research-title">{{ paper.title }}</p>
-          <p class="research-author">{{ paper.author }}</p>
-          <a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer" class="research-link">
-            Read Paper
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
+    <div class="research-grid">
+      {% if content.research_papers %}
+        {% for paper in content.research_papers[:1] %}
+        <div class="research-item">
+          <span class="research-idx">{{ '%02d'|format(loop.index) }}</span>
+          <div class="research-content">
+            <p class="research-title">{{ paper.title }}</p>
+            <p class="research-author">{{ paper.author }}</p>
+            <a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer" class="research-link">
+              Read Paper
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
         </div>
+        {% endfor %}
+      {% else %}
+        <div class="research-item">
+          <span class="research-idx">01</span>
+          <div class="research-content">
+            <p class="research-title">Research Coming Soon</p>
+            <p class="research-author">BioGenAI Solutions</p>
+          </div>
+        </div>
+      {% endif %}
+      <!-- Placeholder card (always shown) -->
+      <div class="research-placeholder">
+        <p class="research-placeholder-text">[Research Data To Be Displayed]</p>
       </div>
-      {% endfor %}
     </div>
-    {% if content.research_papers|length > 2 %}
+    {% if content.research_papers and content.research_papers|length > 1 %}
     <div style="margin-top:2rem">
       <a href="/research" class="btn btn-outline">View All Research</a>
     </div>
     {% endif %}
   </div>
 </section>
-{% endif %}
 
 <!-- ════ CTA ════ -->
 <section class="cta-banner" aria-labelledby="cta-heading">
   <div class="container">
-    <h2 id="cta-heading">Ready to Advance Your Research?</h2>
-    <p>Partner with BioGenAI Solutions to unlock the full potential of AI, genomics, and precision medicine for your organization.</p>
-    <div class="cta-actions">
-      <a href="/contact" class="btn btn-white">Contact Us</a>
-      <a href="/about"   class="btn btn-outline-white">Learn More</a>
+    <div class="cta-glass-wrap">
+      <div class="cta-banner-inner">
+        <h2 id="cta-heading">Ready to Advance Your Research?</h2>
+        <p>Partner with BioGenAI Solutions to unlock the full potential of AI, genomics, and precision medicine for your organization.</p>
+        <div class="cta-actions">
+          <a href="/contact" class="btn btn-glass">Contact Us</a>
+          <a href="/about"   class="btn btn-outline-white">Learn More</a>
+        </div>
+        <div class="cta-star" aria-hidden="true">✦</div>
+      </div>
     </div>
   </div>
 </section>
